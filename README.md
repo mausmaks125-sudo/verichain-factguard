@@ -52,6 +52,5 @@
 ## Файлы проекта
 
 Все документы проекта опубликованы в [основном репозитории на GitHub](https://github.com/mausmaks125-sudo/verichain-factguard
-  ).
 
 
