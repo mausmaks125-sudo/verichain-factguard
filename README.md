@@ -43,9 +43,10 @@
 
 Сотрудничество, аудит промптов, разбор кейсов — по запросу: автор отвечает через личные сообщения после краткого описания задачи.
 ## Файлы проекта
+## Файлы проекта
 
-- [Обращение создателя](https://github.com)
-- [VeriChain FactGuard Trial v1.4](https://github.com)
-- [Демо-набор (50 кейсов)](https://github.com)
-- [Инструкция (README 1.4)](https://github.com)
-- [Лицензия](https://github.com)
+- [Обращение создателя](./ОБРАЩЕНИЕ_СОЗДАТЕЛЯ_чистое.html)
+- [VeriChain FactGuard Trial v1.4](./VeriChain_FactGuard_Trial_v1.4.html)
+- [Демо-набор (50 кейсов)](./verichain_demo_50.html)
+- [Инструкция (README 1.4)](./README_1.4.html)
+- [Лицензия](./LICENSE)
