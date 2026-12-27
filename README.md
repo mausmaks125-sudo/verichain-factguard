@@ -47,8 +47,7 @@
 
 ## Файлы проекта
 
-- [Обращение создателя](./ОБРАЩЕНИЕ_СОЗДАТЕЛЯ_чистое.md)
-- [VeriChain FactGuard Trial v1.4](./VeriChain_FactGuard_Trial_v1.4.md)
-- [Демо-набор (50 кейсов)](./verichain_demo_50.jsonl)
-- [Инструкция (README 1.4)](./README_1.4.md)
-- [Лицензия](./LICENSE)
+## Файлы проекта
+
+Все документы проекта опубликованы в [основном репозитории на GitHub](https://github.com).
+
